@@ -1665,7 +1665,7 @@ a.move-top span {
 }
 @media(max-width:1366px) {
 	.csslider>ul>li, .bs-slider-overlay1 {
-		min-height: 700px;
+		min-height: 100vh;
 	}
 }
 @media(max-width:1280px) {
@@ -1793,7 +1793,7 @@ a.move-top span {
 		width: 100%;
 	}
 	.csslider>ul>li, .bs-slider-overlay1 {
-		min-height: 600px;
+		min-height: 100vh;
 	}
 }
 @media(max-width:667px) {
@@ -1881,7 +1881,7 @@ a.move-top span {
 		padding: 10px 30px;
 	}
 	.banner-text {
-		padding: 33vw 0 0;
+		padding: 50vw 0 0;
 	}
 	.service-grids h3 {
 		font-size: 20px;
@@ -1927,7 +1927,7 @@ a.move-top span {
 		padding: 4px 15px;
 	}
 	.csslider>ul>li, .bs-slider-overlay1 {
-		min-height: 590px;
+		min-height: 100vh;
 	}
 	.csslider>.navigation {
 		bottom: 30px;
