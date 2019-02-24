@@ -11,10 +11,25 @@
 	<script>
 		addEventListener("load", function () {
 			setTimeout(hideURLbar, 0);
+			carousel_loop();
 		}, false);
 
 		function hideURLbar() {
 			window.scrollTo(0, 1);
+		}
+
+		function carousel_loop(){
+			const scroll_speed = 5000;
+			const array1 = ['slides_1','slides_2','slides_3'];
+			const total_slides = 3;
+			var index = 0;
+			setInterval(function(){
+				
+				let current = index%total_slides;
+				let current_slide = document.getElementById(array1[current]);
+				current_slide.checked = 'checked';
+				index+=1;
+			},scroll_speed)
 		}
 	</script>
 	<!--// Meta tag Keywords -->
@@ -87,10 +102,11 @@
 									<!-- <li><a href="#blog">Latest News</a></li> -->
 									<li><a href="#pricing">Technology</a></li>
 									<li><a href="#testimonials">Portfolio</a></li>
+									<li><a href="#contact">Enquiry</a></li>
 									<li><a href="#subscribe">Subscribe</a></li>
 								</ul>
 							</li>
-							<li><a href="#contact">Contact</a></li>
+							<li><a href="#footer">Contact Us</a></li>
 						</ul>
 					</nav>
 				</div>
@@ -110,7 +126,7 @@
 			<input type="radio" name="slides" checked="checked" id="slides_1" />
 			<input type="radio" name="slides" id="slides_2" />
 			<input type="radio" name="slides" id="slides_3" />
-			<input type="radio" name="slides" id="slides_4" />
+			<!-- <input type="radio" name="slides" id="slides_4" /> -->
 
 			<ul class="banner_slide_bg">
 				<li>
@@ -211,31 +227,31 @@
 		<div class="container py-md-5">
 			<h3 class="heading mb-lg-5 mb-4"> Our Services </h3>
 			<div class="row service-grids">
-				<div class="col-lg-4 col-md-6 grid1">
+				<div class="col-lg-4 col-md-6 col-12">
 					<h5> <span data-aos="zoom-in" class="icon-services fa fa-paint-roller"></span> Website Design </h5>
 					<p>Our sterling web designing services are available at affordable rates. Business to business. Business to
 						client. Responsive and dynamic.</p>
 				</div>
-				<div class="col-lg-4 col-md-6 col-6">
+				<div class="col-lg-4 col-md-6 col-12">
 					<h5> <span data-aos="zoom-in" class="icon-services fa fa-desktop"></span> Software Development </h5>
 					<p>If custom built software is what your business needs, we promise to develop it exactly how you want it. You say
 						it, we make it.</p>
 				</div>
-				<div class="col-lg-4 col-md-6 col-6">
+				<div class="col-lg-4 col-md-6 col-12">
 					<h5> <span data-aos="zoom-in" class="icon-services fa fa-shopping-cart"></span> E Commerce Development </h5>
 					<p>Our excellent e-commerce solutions will help you get your store online real fast. We also provide online store
 						management systems.</p>
 				</div>
-				<div class="col-lg-4 col-md-6 col-6">
+				<div class="col-lg-4 col-md-6 col-12">
 					<h5> <span data-aos="zoom-in" class="icon-services fa fa-mobile-alt"></span> Mobile App Development </h5>
 					<p>We develop agile mobile applications for Android and iOS platform using our excellent app development services.</p>
 				</div>
-				<div class="col-lg-4 col-md-6 col-6">
+				<div class="col-lg-4 col-md-6 col-12">
 					<h5> <span data-aos="zoom-in" class="icon-services fa fa-search"></span> SEO services </h5>
 					<p>What is SEO? Search Engine Optimization is used to show your website in the unpaid search engines (Google,
 						Bing, Yahoo), and improve the ranking of your website</p>
 				</div>
-				<div class="col-lg-4 col-md-6 col-6">
+				<div class="col-lg-4 col-md-6 col-12">
 					<h5> <span data-aos="zoom-in" class="icon-services fa fa-file-alt"></span> CMS </h5>
 					<p>Content Management Systems seems quite small technique but it constructs highly durable content Management
 						System, which is the very ideal for small to medium websites that are frequently updated</p>
@@ -271,7 +287,7 @@
 						employees and customers. We aim to deliver consistent value and build customer loyalty to become the most
 						preferred business solution provider.
 				</div>
-				<div data-aos="fade-up" data-aos-duration="2000" class="col-lg-6 mt-lg-0 mt-5 img">
+				<div data-aos="fade-down" data-aos-duration="2000" class="col-lg-6 mt-lg-0 mt-5 img">
 					<img src="images/s2.jpg" class="img-fluid" alt="" />
 				</div>
 			</div>
@@ -487,7 +503,7 @@
 								<img src="images/testlogo1.png" class="img-fluid" alt="" />
 							</div>
 							<div class="feedback-img-info">
-								<a class="btn btn-primary" href="https://www.gststore99.in" target="_blank">GST store 99</a>
+								<a class="btn btn-info" href="https://www.gststore99.in" target="_blank">GST store 99</a>
 								<p class="font-italic">- Jan 24, 2019</p>
 							</div>
 							<div class="clearfix"></div>
@@ -502,9 +518,9 @@
 	<!-- //testimonials -->
 
 	<!-- Contact -->
-	<section class="contact py-5" id="contact">
+	<section style="background:#fafafa;" class="contact py-5" id="contact">
 		<div class="container py-sm-3">
-			<h1 class="heading text-capitalize mb-lg-5 mb-4">Contact Us</h1>
+			<h1 class="heading text-capitalize mb-lg-5 mb-4">Write to Us <span><a style="background:#00bcd1; font-weight: 600; border:0px; " href="#footer" class="ml-3 btn btn-primary animated infinite pulse">Contact Info</a></span></h1>
 			<form netlify>
 				<div class="row main-agile-sectns">
 					<div class="col-md-6 agileits-btm-spc form-text1">
@@ -556,23 +572,24 @@
 	<!-- //newsletter -->
 
 	<!-- footer -->
-	<footer class="py-5">
+	<footer class="py-5" id="footer">
 		<div class="container">
 			<div class="row footer_grids">
-				<div class="col-lg-4 col-md-6 mt-lg-0 mt-sm-5 mt-4 footer_left">
+				<div class="col-lg-4 col-md-12 col-12 mt-2 footer_left">
 					<h3 class="mb-sm-4 mb-3">About Us</h3>
 					<p>Bongtech Solution Pvt Ltd is providing an array of customized services and end-to-end solutions in the field of
 						E-Commerce, Web Application Development, Web Designing, Headquartered in Kolkata (India) </p>
 				</div>
-				<div class="col-lg-4 col-md-6 mt-lg-0 mt-sm-5 mt-4 footer_middle">
+				<div class="col-lg-4 col-md-12 col-12 mt-2  footer_middle">
 
 				</div>
-				<div class="col-lg-4 col-md-6 mt-lg-0 mt-sm-5 mt-4 footer_right">
+				<div class="col-lg-4 col-md-12 col-12 mt-2  footer_right">
 					<h3 class="mb-sm-4 mb-3">Contact Info</h3>
-					<p data-aos="zoom-in" data-aos-duration="1000"> <span class="fa mr-1 fa-map-marker"></span> 88,Charu Chandra Place East ,Kolkata-33 </p>
+					<p data-aos="zoom-in" data-aos-duration="1000"> <span class="fa mr-1 fa-map-marker"></span><a href="https://goo.gl/maps/sGUNHVj3w2B2" target="_blank">&nbsp;88,Charu Chandra Place East, Kolkata-33 </a></p>
 					<p data-aos="zoom-in" data-aos-duration="1500"> <span class="fa mr-1 fa-envelope"></span>
 						<a>info@bongtechsolutions.com</a> </p>
-					<p data-aos="zoom-in" data-aos-duration="2000"> <span class="fa mr-1 fa-phone"></span> +91(033) 46016750 </p>
+					<p data-aos="zoom-in" data-aos-duration="2000"> <span class="fa mr-1 fa-phone"></span> <a href="tel:+91-033-460-16750">+91(033) 46016750</a> </p>
+
 					<p data-aos="zoom-in" data-aos-duration="2500"> <span class="fa mr-1 fa-clock"></span>Mon-Sat 10:00–19:00</p>
 				</div>
 			</div>
