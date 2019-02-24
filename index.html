@@ -34,18 +34,29 @@
 	 rel="stylesheet">
 	<!--//web font-->
 
+	<style>
+		html,body
+		{
+			width: 100%;
+			height: 100%;
+			margin: 0px;
+			padding: 0px;
+			
+		}
+
+		.icon-services{
+				background: #FC5C7D !important;  /* fallback for old browsers */
+				background: -webkit-linear-gradient(45deg, #6A82FB, #FC5C7D) !important;  /* Chrome 10-25, Safari 5.1-6 */
+				background: linear-gradient(45deg, #6A82FB, #FC5C7D) !important; /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+	
+			}
+	</style>
+
+
 </head>
 
 <body>
 
-	<style>
-		.icon-services{
-			background: #FC5C7D !important;  /* fallback for old browsers */
-			background: -webkit-linear-gradient(45deg, #6A82FB, #FC5C7D) !important;  /* Chrome 10-25, Safari 5.1-6 */
-			background: linear-gradient(45deg, #6A82FB, #FC5C7D) !important; /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
-
-		}
-	</style>
 
 	<!-- header -->
 	<header>
@@ -185,8 +196,8 @@
 	<!-- welcome -->
 	<section class="welcome py-5" id="welcome">
 		<div class="container py-sm-3">
-			<h3 data-aos="fade-right" data-aos-duration="1500" class="heading mb-4">Welcome to <b>Bongtech Solutions</b></h3>
-			<p data-aos="fade-right" data-aos-duration="2000"> Bongtech Solution Pvt Ltd is providing an array of customized
+			<h3 data-aos="fade-up" data-aos-duration="1500" class="heading mb-4">Welcome to <b>Bongtech Solutions</b></h3>
+			<p data-aos="fade-up" data-aos-duration="2000"> Bongtech Solution Pvt Ltd is providing an array of customized
 				services and end-to-end solutions in the field of
 				E-Commerce, Web Application Development, Web Designing, Content Management Solutions, Android Application
 				Development, Custom Software Solutions and in Search Engine Optimization. Headquartered in Kolkata (India)</p>
@@ -205,27 +216,27 @@
 					<p>Our sterling web designing services are available at affordable rates. Business to business. Business to
 						client. Responsive and dynamic.</p>
 				</div>
-				<div class="col-lg-4 col-md-6 mt-md-0 mt-5 grid1">
+				<div class="col-lg-4 col-md-6 col-6">
 					<h5> <span data-aos="zoom-in" class="icon-services fa fa-desktop"></span> Software Development </h5>
 					<p>If custom built software is what your business needs, we promise to develop it exactly how you want it. You say
 						it, we make it.</p>
 				</div>
-				<div class="col-lg-4 col-md-6 mt-lg-0 mt-5 grid1">
+				<div class="col-lg-4 col-md-6 col-6">
 					<h5> <span data-aos="zoom-in" class="icon-services fa fa-shopping-cart"></span> E Commerce Development </h5>
 					<p>Our excellent e-commerce solutions will help you get your store online real fast. We also provide online store
 						management systems.</p>
 				</div>
-				<div class="col-lg-4 col-md-6 mt-md-0 mt-5 grid1">
+				<div class="col-lg-4 col-md-6 col-6">
 					<h5> <span data-aos="zoom-in" class="icon-services fa fa-mobile-alt"></span> Mobile App Development </h5>
 					<p>We develop agile mobile applications for Android and iOS platform using our excellent app development services.</p>
 				</div>
-				<div class="col-lg-4 col-md-6 mt-md-0 mt-5 grid1">
+				<div class="col-lg-4 col-md-6 col-6">
 					<h5> <span data-aos="zoom-in" class="icon-services fa fa-search"></span> SEO services </h5>
 					<p>What is SEO? Search Engine Optimization is used to show your website in the unpaid search engines (Google,
 						Bing, Yahoo), and improve the ranking of your website</p>
 				</div>
-				<div class="col-lg-4 col-md-6 mt-md-0 mt-5 grid1">
-					<h5> <span  data-aos="zoom-in" class="icon-services fa fa-file-alt"></span> CMS </h5>
+				<div class="col-lg-4 col-md-6 col-6">
+					<h5> <span data-aos="zoom-in" class="icon-services fa fa-file-alt"></span> CMS </h5>
 					<p>Content Management Systems seems quite small technique but it constructs highly durable content Management
 						System, which is the very ideal for small to medium websites that are frequently updated</p>
 				</div>
@@ -260,7 +271,7 @@
 						employees and customers. We aim to deliver consistent value and build customer loyalty to become the most
 						preferred business solution provider.
 				</div>
-				<div data-aos="fade-left" data-aos-duration="2000" class="col-lg-6 mt-lg-0 mt-5 img">
+				<div data-aos="fade-up" data-aos-duration="2000" class="col-lg-6 mt-lg-0 mt-5 img">
 					<img src="images/s2.jpg" class="img-fluid" alt="" />
 				</div>
 			</div>
@@ -272,7 +283,7 @@
 	<section class="section py-5 bg-light">
 		<div class="container py-md-5">
 			<div class="row section_grids">
-				<div data-aos="fade-right" data-aos-duration="2000" class="col-lg-6">
+				<div data-aos="fade-up" data-aos-duration="2000" class="col-lg-6">
 					<img src="images/s1.jpg" class="img-fluid" alt="" />
 				</div>
 				<div class="col-lg-6 mt-lg-0 mt-5">
@@ -494,27 +505,27 @@
 	<section class="contact py-5" id="contact">
 		<div class="container py-sm-3">
 			<h1 class="heading text-capitalize mb-lg-5 mb-4">Contact Us</h1>
-			<form netlify action="#" method="post">
+			<form netlify>
 				<div class="row main-agile-sectns">
 					<div class="col-md-6 agileits-btm-spc form-text1">
-						<input type="text" name="Name" placeholder="Enter Your Name" required="">
+						<input type="text" name="Name" placeholder="Enter Your Name" required>
 					</div>
 					<div class="col-md-6 agileits-btm-spc form-text2">
-						<input type="text" name="Phone no" placeholder="Enter Phone Number" required="">
+						<input type="number" min="1111111111" max="9999999999" name="Phone no" placeholder="Enter Phone Number" required>
 					</div>
 				</div>
 				<div class="row main-agile-sectns">
 					<div class="col-md-6 agileits-btm-spc form-text1">
-						<input type="text" name="subject" placeholder="Enter Subject" required="">
+						<input type="text" name="subject" placeholder="Enter Subject" required>
 					</div>
 
 					<div class="col-md-6 agileits-btm-spc form-text1">
-						<input type="email" name="email" placeholder="Enter Your Email" required="">
+						<input type="email" name="email" placeholder="Enter Your Email" required>
 					</div>
 				</div>
 				<div class="main-agile-sectns ">
 					<div class="agileits-btm-spc form-text2 p-0">
-						<textarea placeholder="Enter Your Message Here"></textarea>
+						<textarea placeholder="Enter Your Message Here"required></textarea>
 					</div>
 				</div>
 				<button type="submit" class="btn">Submit</button>
@@ -558,11 +569,11 @@
 				</div>
 				<div class="col-lg-4 col-md-6 mt-lg-0 mt-sm-5 mt-4 footer_right">
 					<h3 class="mb-sm-4 mb-3">Contact Info</h3>
-					<p data-aos="zoom-in"> <span class="fa mr-1 fa-map-marker"></span> 88,Charu Chandra Place East ,Kolkata-33 </p>
-					<p data-aos="zoom-in"> <span class="fa mr-1 fa-envelope"></span>
+					<p data-aos="zoom-in" data-aos-duration="1000"> <span class="fa mr-1 fa-map-marker"></span> 88,Charu Chandra Place East ,Kolkata-33 </p>
+					<p data-aos="zoom-in" data-aos-duration="1500"> <span class="fa mr-1 fa-envelope"></span>
 						<a>info@bongtechsolutions.com</a> </p>
-					<p data-aos="zoom-in"> <span class="fa mr-1 fa-phone"></span> +91(033) 46016750 </p>
-					<p data-aos="zoom-in"> <span class="fa mr-1 fa-clock"></span>Mon-Sat 10:00–19:00</p>
+					<p data-aos="zoom-in" data-aos-duration="2000"> <span class="fa mr-1 fa-phone"></span> +91(033) 46016750 </p>
+					<p data-aos="zoom-in" data-aos-duration="2500"> <span class="fa mr-1 fa-clock"></span>Mon-Sat 10:00–19:00</p>
 				</div>
 			</div>
 			<!-- To Top -->
