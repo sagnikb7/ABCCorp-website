@@ -280,8 +280,8 @@ p.sub-para {
 /* //text slider */
 
 .bs-slider-overlay1 {
-    width: 100%;
-    height: 100%; 
+    width: 100vw;
+    height: auto;
 	background: rgba(0, 0, 0, 0.3);
     background-size: 2px;
     -webkit-background-size: 2px;
