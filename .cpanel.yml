@@ -1,5 +1,5 @@
 ---
 deployment:
  tasks:
- - export DEPLOYPATH=/home/user/public_html/bts
+ - export DEPLOYPATH=/home/bongtech/public_html/bts
  - /  $DEPLOYPATH
