@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Case Study — ShopLocal Market | ABC Corp</title>
+  <meta name="description" content="How ABC Corp built a full-stack marketplace connecting local vendors with customers.">
+
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'><rect width='40' height='40' fill='%23E07050'/><rect x='8' y='8' width='24' height='24' fill='white' opacity='0.9'/></svg>" type="image/svg+xml">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/design-system.css">
+  <link rel="stylesheet" href="css/style.css">
+
+  <style>
+    .case-hero {
+      min-height: 60vh;
+      display: flex;
+      align-items: flex-end;
+      background: var(--color-surface-900);
+      padding: calc(var(--header-height) + var(--space-16)) 0 var(--space-16);
+    }
+
+    .case-meta {
+      display: flex;
+      gap: var(--space-8);
+      margin-bottom: var(--space-8);
+    }
+
+    .case-meta-item {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-1);
+    }
+
+    .case-meta-label {
+      font-size: var(--text-xs);
+      font-weight: 400;
+      color: var(--color-surface-500);
+      text-transform: uppercase;
+      letter-spacing: var(--tracking-widest);
+    }
+
+    .case-meta-value {
+      color: var(--color-white);
+      font-size: var(--text-sm);
+    }
+
+    .case-hero h1 {
+      font-size: var(--text-7xl);
+      font-weight: 200;
+      color: var(--color-white);
+      margin-bottom: var(--space-6);
+    }
+
+    .case-hero p.case-lead {
+      font-size: var(--text-lg);
+      color: var(--color-surface-400);
+      max-width: 600px;
+      line-height: var(--leading-relaxed);
+    }
+
+    .case-body {
+      padding: var(--space-24) 0;
+    }
+
+    .case-body .container {
+      max-width: 760px;
+    }
+
+    .case-section {
+      margin-bottom: var(--space-16);
+    }
+
+    .case-section h2 {
+      font-size: var(--text-3xl);
+      font-weight: 700;
+      margin-bottom: var(--space-6);
+    }
+
+    .case-section p {
+      color: var(--color-surface-500);
+      line-height: var(--leading-relaxed);
+      margin-bottom: var(--space-4);
+    }
+
+    .case-section ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    .case-section ul li {
+      display: flex;
+      align-items: center;
+      gap: var(--space-3);
+      padding: var(--space-3) 0;
+      color: var(--color-surface-600);
+      border-bottom: 1px solid var(--color-surface-200);
+    }
+
+    .case-section ul li::before {
+      content: '\2014';
+      color: var(--color-primary-500);
+      font-weight: 300;
+    }
+
+    .case-stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: var(--space-8);
+      padding: var(--space-10) 0;
+      border-top: 1px solid var(--color-surface-200);
+      border-bottom: 1px solid var(--color-surface-200);
+      margin-bottom: var(--space-16);
+    }
+
+    .case-stat-num {
+      font-size: var(--text-5xl);
+      font-weight: 100;
+      color: var(--color-surface-900);
+      line-height: 1;
+    }
+
+    .case-stat-label {
+      font-size: var(--text-xs);
+      color: var(--color-surface-500);
+      text-transform: uppercase;
+      letter-spacing: var(--tracking-widest);
+      margin-top: var(--space-2);
+    }
+
+    .case-nav {
+      display: flex;
+      justify-content: space-between;
+      padding: var(--space-10) 0;
+      border-top: 1px solid var(--color-surface-200);
+    }
+
+    @media (max-width: 768px) {
+      .case-hero h1 { font-size: var(--text-5xl); }
+      .case-meta { flex-wrap: wrap; gap: var(--space-4); }
+      .case-stats { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Header -->
+  <header id="header">
+    <div class="container header-inner">
+      <a href="/" class="logo">
+        <span class="logo-bold">ABC</span><span class="logo-thin">Corp</span>
+      </a>
+      <nav id="nav">
+        <ul>
+          <li><a href="/#services">Services</a></li>
+          <li><a href="/#about">About</a></li>
+          <li><a href="/#portfolio">Work</a></li>
+          <li><a href="/#careers">Careers</a></li>
+          <li><a href="/#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <a href="/#contact" class="header-cta">Let's Talk <span>&rarr;</span></a>
+      </div>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Case Study Hero -->
+  <section class="case-hero">
+    <div class="container">
+      <div class="case-meta">
+        <div class="case-meta-item">
+          <span class="case-meta-label">Client</span>
+          <span class="case-meta-value">ShopLocal Market</span>
+        </div>
+        <div class="case-meta-item">
+          <span class="case-meta-label">Category</span>
+          <span class="case-meta-value">E-Commerce</span>
+        </div>
+        <div class="case-meta-item">
+          <span class="case-meta-label">Year</span>
+          <span class="case-meta-value">2024</span>
+        </div>
+        <div class="case-meta-item">
+          <span class="case-meta-label">Stack</span>
+          <span class="case-meta-value">React, Node.js, PostgreSQL</span>
+        </div>
+      </div>
+      <h1>ShopLocal Market</h1>
+      <p class="case-lead">A full-stack marketplace connecting local vendors with customers, featuring real-time inventory, payment processing, and delivery tracking.</p>
+    </div>
+  </section>
+
+  <!-- Case Study Body -->
+  <section class="case-body section-light">
+    <div class="container">
+
+      <div class="case-stats">
+        <div>
+          <div class="case-stat-num">12 wk</div>
+          <div class="case-stat-label">Development</div>
+        </div>
+        <div>
+          <div class="case-stat-num">150+</div>
+          <div class="case-stat-label">Vendors Onboarded</div>
+        </div>
+        <div>
+          <div class="case-stat-num">40%</div>
+          <div class="case-stat-label">Revenue Growth</div>
+        </div>
+      </div>
+
+      <div class="case-section">
+        <h2>The Challenge</h2>
+        <p>ShopLocal needed a platform that could onboard small vendors quickly, handle real-time inventory across multiple sellers, and provide a seamless checkout experience for buyers — all without requiring vendors to have technical expertise.</p>
+        <p>The existing process was entirely manual: spreadsheets for inventory, phone calls for orders, and cash-on-delivery as the only payment option.</p>
+      </div>
+
+      <div class="case-section">
+        <h2>Our Approach</h2>
+        <p>We designed and built a full-stack marketplace from the ground up, focusing on simplicity for vendors and reliability for buyers.</p>
+        <ul>
+          <li>Vendor dashboard with drag-and-drop product management</li>
+          <li>Real-time inventory sync across all storefronts</li>
+          <li>Integrated payment gateway with UPI, cards, and net banking</li>
+          <li>Order tracking with SMS and email notifications</li>
+          <li>Admin panel for marketplace-wide analytics</li>
+        </ul>
+      </div>
+
+      <div class="case-section">
+        <h2>The Outcome</h2>
+        <p>Within three months of launch, ShopLocal onboarded 150+ vendors and saw a 40% increase in overall transaction volume. The average vendor setup time dropped from days to under 30 minutes.</p>
+        <p>The platform now serves as the primary sales channel for the majority of its vendors, with plans to expand to two additional cities.</p>
+      </div>
+
+      <div class="case-nav">
+        <a href="/" class="link-arrow">&larr; <span>All projects</span></a>
+        <a href="/#contact" class="link-arrow">Start your project <span>&rarr;</span></a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="/" class="logo">
+            <span class="logo-bold">ABC</span><span class="logo-thin">Corp</span>
+          </a>
+          <p>End-to-end digital solutions that elevate your business and accelerate growth.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="/#services">Services</a></li>
+            <li><a href="/#about">About</a></li>
+            <li><a href="/#portfolio">Work</a></li>
+            <li><a href="/#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4>Contact</h4>
+          <p>info@abccorp.com</p>
+          <p>+91 (033) 46016750</p>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; 2026 ABC Corp. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const toggle = document.getElementById('nav-toggle');
+    const nav = document.getElementById('nav');
+    toggle.addEventListener('click', () => {
+      nav.classList.toggle('open');
+      toggle.classList.toggle('active');
+    });
+
+    const header = document.getElementById('header');
+    window.addEventListener('scroll', () => {
+      header.classList.toggle('scrolled', window.scrollY > 50);
+    });
+  </script>
+
+</body>
+
+</html>
